@@ -3,6 +3,8 @@
 A **full-stack vector database and semantic search engine** built from scratch using Python.  
 Implements advanced similarity search algorithms and provides an interactive UI for visualization.
 
+🌐Live Demo Link: https://unpaired-status-semifinal.ngrok-free.dev
+
 ---
 
 ## 🧠 Overview
